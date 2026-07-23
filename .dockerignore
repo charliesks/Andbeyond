@@ -1,0 +1,15 @@
+.git
+.gitignore
+**/.DS_Store
+
+Design
+Elements
+tools
+
+Dockerfile
+docker-compose.yml
+.env
+.env.*
+!.env.example
+
+*.md
