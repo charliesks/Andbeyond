@@ -38,11 +38,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const slides = document.querySelectorAll('.hero-slide');
     let currentSlide = 0;
 
+    const dots = document.querySelectorAll('.hero-dots span');
+
+    const showSlide = (index) => {
+        slides[currentSlide].classList.remove('active');
+        if (dots[currentSlide]) dots[currentSlide].classList.remove('active');
+        currentSlide = index;
+        slides[currentSlide].classList.add('active');
+        if (dots[currentSlide]) dots[currentSlide].classList.add('active');
+    };
+
     if (slides.length > 0) {
         setInterval(() => {
-            slides[currentSlide].classList.remove('active');
-            currentSlide = (currentSlide + 1) % slides.length;
-            slides[currentSlide].classList.add('active');
+            showSlide((currentSlide + 1) % slides.length);
         }, 5000);
     }
 
