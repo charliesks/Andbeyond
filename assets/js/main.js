@@ -114,22 +114,18 @@ document.addEventListener('DOMContentLoaded', () => {
             const submitBtn = contactForm.querySelector('button[type="submit"]');
             const originalText = submitBtn.innerText;
             
-            submitBtn.innerText = 'Sending...';
-            submitBtn.disabled = true;
+            const name = contactForm.name.value.trim();
+            const email = contactForm.email.value.trim();
+            const subject = contactForm.subject.value.trim();
+            const message = contactForm.message.value.trim();
+            const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
 
-            // Simulate sending
+            submitBtn.innerText = 'Opening email...';
+            window.location.href = `mailto:info@andbeyondmena.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
             setTimeout(() => {
-                submitBtn.innerText = 'Message Sent!';
-                submitBtn.style.background = '#4CAF50';
-                submitBtn.style.color = 'white';
-                
-                setTimeout(() => {
-                    contactForm.reset();
-                    submitBtn.innerText = originalText;
-                    submitBtn.style.background = '';
-                    submitBtn.style.color = '';
-                    submitBtn.disabled = false;
-                }, 3000);
+                submitBtn.innerText = originalText;
+                submitBtn.disabled = false;
             }, 1500);
         });
     }

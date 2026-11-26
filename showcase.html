@@ -12,76 +12,128 @@
         <div class="nav-links">
             <a href="index.html">HOME</a>
             <a href="about.html">ABOUT US</a>
-            <a href="services.html">SERVICES</a>
-            <a href="showcase.html">SHOWCASES</a>
+            <div class="dropdown">
+                <a href="#" class="dropdown-toggle">SERVICES</a>
+                <div class="dropdown-menu">
+                    <a href="production.html">PRODUCTION</a>
+                    <a href="content-creation.html">CONTENT CREATION</a>
+                    <a href="graphics-animation.html">GRAPHICS & ANIMATION</a>
+                    <a href="talent-management.html">ARTIST & EVENT MANAGEMENT</a>
+                    <a href="digital-distribution.html">DIGITAL DISTRIBUTION</a>
+                    <a href="digital-media-management.html">DIGITAL MEDIA MANAGEMENT</a>
+                    <a href="original-formats.html">ORIGINAL FORMATS</a>
+                </div>
+            </div>
+            <a href="be-the-agency.html">BE THE AGENCY</a>
+            <a href="beyond-music.html">BEYOND MUSIC</a>
             <a href="contact.html">CONTACT US</a>
         </div>
     </nav>
-
     <header class="glass" id="main-header">
         <div class="container header-content">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="assets/img/logo_white.png" alt="AndBeyond MENA Logo">
-                </a>
-            </div>
-            <button class="menu-toggle" id="menu-btn">
-                <span>MENU</span>
-                <div class="hamburger">
-                    <i></i>
-                </div>
-            </button>
+            <div class="logo"><a href="index.html"><img src="assets/img/logo_white.png" alt="Logo"></a></div>
+            <button class="menu-toggle" id="menu-btn"><span>MENU</span><div class="hamburger"><i></i></div></button>
         </div>
     </header>
 
     <main>
-        <section class="hero" style="height: 50vh;">
-            <div class="hero-overlay"></div>
-            <div class="container hero-container">
-                <h1 class="hero-title animate-fade-in">Showcases</h1>
+        <section class="subpage-hero" style="background-color: #2a1c4d;">
+            <div class="container">
+                <h1 class="hero-title">Showcases</h1>
             </div>
         </section>
-
-        <section class="showcase">
+        <section class="showcase" id="showcase">
             <div class="container">
+                <div class="section-heading reveal">
+                    <h2 class="section-title">Showcases</h2>
+                    <p class="section-kicker">Selected work</p>
+                </div>
                 <div class="showcase-grid">
                     <div class="showcase-item reveal">
-                        <img src="assets/img/showcase/El Bint El Awiye - Wael Kfoury 1000x806.jpg" alt="Wael Kfoury" class="showcase-img">
+                        <div class="showcase-media">
+                            <img src="assets/img/showcase/El Bint El Awiye - Wael Kfoury 1000x806.jpg" alt="Wael Kfoury" class="showcase-img">
+                            <div class="showcase-overlay">
+                                <a href="https://www.youtube.com/watch?v=QqiqISFT15w&list=RDQqiqISFT15w&start_radio=1" target="_blank" class="watch-link">
+                                    <span class="watch-icon">▶</span>
+                                    <span>Watch on YouTube</span>
+                                </a>
+                            </div>
+                        </div>
                         <div class="showcase-info">
                             <span class="showcase-tag">Digital Distribution, Production</span>
                             <h3>Wael Kfoury</h3>
                         </div>
                     </div>
                     <div class="showcase-item reveal">
-                        <img src="assets/img/showcase/Cedars Art 1000x1262.jpg" alt="Cedars Art" class="showcase-img">
+                        <div class="showcase-media">
+                            <img src="assets/img/showcase/Cedars Art 1000x1262.jpg" alt="Cedars Art" class="showcase-img">
+                            <div class="showcase-overlay">
+                                <a href="https://www.youtube.com/@CedarsArtProduction" target="_blank" class="watch-link">
+                                    <span class="watch-icon">▶</span>
+                                    <span>Watch on YouTube</span>
+                                </a>
+                            </div>
+                        </div>
                         <div class="showcase-info">
                             <span class="showcase-tag">Digital Media Management</span>
                             <h3>Cedars Art</h3>
                         </div>
                     </div>
                     <div class="showcase-item reveal">
-                        <img src="assets/img/showcase/Negm Aali - Georges Wassouf 1000x890.jpg" alt="Georges Wassouf" class="showcase-img">
+                        <div class="showcase-media">
+                            <img src="assets/img/showcase/Negm Aali - Georges Wassouf 1000x890.jpg" alt="Georges Wassouf" class="showcase-img">
+                            <div class="showcase-overlay">
+                                <a href="https://www.youtube.com/watch?v=cwYI_HqTA3o&list=RDcwYI_HqTA3o&start_radio=1&pp=ygUYbmFqbSBhbGkgZ2VvcmdlcyB3YXNzb3VmoAcB" target="_blank" class="watch-link">
+                                    <span class="watch-icon">▶</span>
+                                    <span>Watch on YouTube</span>
+                                </a>
+                            </div>
+                        </div>
                         <div class="showcase-info">
                             <span class="showcase-tag">Production</span>
                             <h3>Georges Wassouf</h3>
                         </div>
                     </div>
                     <div class="showcase-item reveal">
-                        <img src="assets/img/showcase/IQ International awards 1000x806.jpg" alt="IQ Awards" class="showcase-img">
+                        <div class="showcase-media">
+                            <img src="assets/img/showcase/IQ International awards 1000x806.jpg" alt="IQ Awards" class="showcase-img">
+                            <div class="showcase-overlay">
+                                <a href="https://www.youtube.com/@IraqAwards" target="_blank" class="watch-link">
+                                    <span class="watch-icon">▶</span>
+                                    <span>Watch on YouTube</span>
+                                </a>
+                            </div>
+                        </div>
                         <div class="showcase-info">
                             <span class="showcase-tag">Event Management</span>
                             <h3>IQ International Awards</h3>
                         </div>
                     </div>
                     <div class="showcase-item reveal">
-                        <img src="assets/img/showcase/Yeslamli li bighar - Marwan Khoury  1000x1262.jpg" alt="Marwan Khoury" class="showcase-img">
+                        <div class="showcase-media">
+                            <img src="assets/img/showcase/Yeslamli li bighar - Marwan Khoury  1000x1262.jpg" alt="Marwan Khoury" class="showcase-img">
+                            <div class="showcase-overlay">
+                                <a href="https://www.youtube.com/watch?v=NQU1cCWAbj8&list=RDNQU1cCWAbj8&start_radio=1&pp=ygUWbWFyd2FuIGtob3VyeSB5ZXNsYW1saaAHAQ%3D%3D" target="_blank" class="watch-link">
+                                    <span class="watch-icon">▶</span>
+                                    <span>Watch on YouTube</span>
+                                </a>
+                            </div>
+                        </div>
                         <div class="showcase-info">
                             <span class="showcase-tag">Production</span>
                             <h3>Marwan Khoury</h3>
                         </div>
                     </div>
                     <div class="showcase-item reveal">
-                        <img src="assets/img/showcase/Taqwa 3al Qahwa 1000x890.jpg" alt="Taqwa" class="showcase-img">
+                        <div class="showcase-media">
+                            <img src="assets/img/showcase/Taqwa 3al Qahwa 1000x890.jpg" alt="Taqwa" class="showcase-img">
+                            <div class="showcase-overlay">
+                                <a href="https://www.youtube.com/watch?v=RlTj5dRKqE8&list=PLRAs7qDkoK9fRnn6V1rHALoNY4dnvjC_s" target="_blank" class="watch-link">
+                                    <span class="watch-icon">▶</span>
+                                    <span>Watch on YouTube</span>
+                                </a>
+                            </div>
+                        </div>
                         <div class="showcase-info">
                             <span class="showcase-tag">Content Creation</span>
                             <h3>Taqwa 3al Qahwa</h3>
@@ -91,15 +143,49 @@
             </div>
         </section>
     </main>
-
-    <footer id="footer">
+    <footer id="footer" style="margin-top: 0;">
+        
+        <div class="container footer-grid">
+            <div class="footer-col reveal">
+                <h4>About Us</h4>
+                <p>Establishing digital horizons since 2018. A positive hub for talents and brands.</p>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html#services">Services</a></li>
+                    <li><a href="be-the-agency.html">Be The Agency</a></li>
+                    <li><a href="beyond-music.html">Beyond Music</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Offices</h4>
+                <div class="footer-links">
+                    <p>Beirut, Lebanon</p>
+                    <p style="margin-top: 10px;">Riyadh, KSA</p>
+                </div>
+            </div>
+            <div class="footer-col reveal">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://facebook.com/andbeyondmena" class="social-item" target="_blank" rel="noopener noreferrer"><img src="assets/img/social/Footer-facebook-icon-70x70.png" alt="Facebook"></a>
+                    <a href="https://instagram.com/andbeyondmena" class="social-item" target="_blank" rel="noopener noreferrer"><img src="assets/img/social/Footer-instagram-icon-70x70.png" alt="Instagram"></a>
+                    <a href="https://www.linkedin.com/company/and-beyond-mena/" class="social-item" target="_blank" rel="noopener noreferrer"><img src="assets/img/social/Footer-linkedin-icon-70x70.png" alt="LinkedIn"></a>
+                    <a href="https://tiktok.com/andbeyondmena" class="social-item" target="_blank" rel="noopener noreferrer"><img src="assets/img/social/Footer-tiktok-icon-70x70.png" alt="TikTok"></a>
+                    <a href="https://x.com/AndBeyondMENA?s=20" class="social-item" target="_blank" rel="noopener noreferrer"><img src="assets/img/social/Footer-twitter-icon-70x70.png" alt="Twitter"></a>
+                    <a href="https://www.youtube.com/@AndBeyondMena" class="social-item" target="_blank" rel="noopener noreferrer"><img src="assets/img/social/Footer-youtube-icon-70x70.png" alt="YouTube"></a>
+                </div>
+            </div>
+        </div>
         <div class="footer-bottom">
             <div class="container">
-                <p>&copy; 2026 AndBeyond MENA. All rights reserved.</p>
+                <p>&copy; 2027 AndBeyond MENA. All rights reserved.</p>
             </div>
         </div>
     </footer>
-
     <script src="assets/js/main.js"></script>
 </body>
 </html>
