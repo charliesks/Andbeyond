@@ -11,6 +11,7 @@
     <nav class="nav-overlay" id="nav-menu">
         <button class="close-menu" id="close-btn">CLOSE</button>
         <div class="nav-links">
+            <button type="button" class="lang-toggle" aria-label="Switch language">عربي</button>
             <a href="index.html">HOME</a>
             <a href="about.html">ABOUT US</a>
             <div class="dropdown">
@@ -37,6 +38,7 @@
                     <img src="assets/img/logo_white.png" alt="AndBeyond MENA Logo">
                 </a>
             </div>
+            <button type="button" class="lang-toggle" aria-label="Switch language">عربي</button>
             <button class="menu-toggle" id="menu-btn">
                 <span></span>
                 <div class="hamburger">
@@ -55,16 +57,16 @@
             </div>
             <div class="hero-overlay"></div>
             <div class="container hero-container">
-                <h1 class="hero-title animate-fade-in">
+                <h1 class="hero-title animate-fade-in" data-i18n-html="hero.title">
                     Production<br>
                     <span class="gold-text">Creative</span> Content
                 </h1>
                 <p class="hero-subtitle animate-fade-in">We don't believe in the box.</p>
                 <a href="#horizons" class="btn btn-gold animate-fade-in">Know More</a>
-                <div class="hero-dots" aria-hidden="true">
-                    <span class="active"></span>
-                    <span></span>
-                    <span></span>
+                <div class="hero-dots">
+                    <button type="button" class="active" aria-label="Slide 1"></button>
+                    <button type="button" aria-label="Slide 2"></button>
+                    <button type="button" aria-label="Slide 3"></button>
                 </div>
             </div>
         </section>
@@ -173,7 +175,7 @@
         <section class="horizons reveal" id="horizons">
             <div class="container">
                 <div class="horizons-content">
-                    <div class="horizons-text">
+                    <div class="horizons-text" data-i18n-html="horizons.text">
                         And Beyond opens new horizons throughout digital solutions, graphic and motion design, brand establishment, activation and development, building bridges, and finding common fields facilitating creative operations as well as content creation in different types, in order to launch and organize campaigns and promotional outlets
                     </div>
                     <div class="horizons-img">
@@ -214,7 +216,7 @@
                     </div>
                     <div class="goals-text">
                         <h4>OUR GOALS</h4>
-                        <div class="goals-content">
+                        <div class="goals-content" data-i18n-html="goals.text">
                             <strong>“You Inspire... We Create”</strong> is our belief and motto, so we deal with every client with the best suitable assets for his business, assuring that it matches his goals and targets, maximizing benefits and reach
                         </div>
                     </div>
@@ -282,23 +284,94 @@
                 </div>
                 <div class="partners-marquee">
                 <div class="partners-slider">
-                    <img src="assets/img/partners/Success Partner 1.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 2.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 3.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 4.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 5.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 6.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 7.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 10.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 11.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 12.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 13.png" alt="Partner" class="invert-logo">
-                    <!-- Duplicate for infinite scroll -->
-                    <img src="assets/img/partners/Success Partner 1.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 2.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 3.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 4.png" alt="Partner" class="invert-logo">
-                    <img src="assets/img/partners/Success Partner 5.png" alt="Partner" class="invert-logo">
+                    <a class="partner-logo" href="https://www.youtube.com/@CedarsArtProduction" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 1.png" alt="Cedars Art Production" class="invert-logo">
+                        <span class="partner-name">Cedars Art Production</span>
+                    </a>
+                    <a class="partner-logo" href="https://www.youtube.com/watch?v=QqiqISFT15w" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 2.png" alt="Wael Kfoury" class="invert-logo">
+                        <span class="partner-name">Wael Kfoury</span>
+                    </a>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 3.png" alt="Arab Motion" class="invert-logo">
+                        <span class="partner-name">Arab Motion</span>
+                    </div>
+                    <a class="partner-logo" href="https://www.youtube.com/watch?v=cwYI_HqTA3o" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 4.png" alt="Georges Wassouf" class="invert-logo">
+                        <span class="partner-name">Georges Wassouf</span>
+                    </a>
+                    <a class="partner-logo" href="https://www.youtube.com/watch?v=NQU1cCWAbj8" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 5.png" alt="Marwan Khoury" class="invert-logo">
+                        <span class="partner-name">Marwan Khoury</span>
+                    </a>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 6.png" alt="Beirut Sports Club" class="invert-logo">
+                        <span class="partner-name">Beirut Sports Club</span>
+                    </div>
+                    <a class="partner-logo" href="https://www.youtube.com/@IraqAwards" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 7.png" alt="IQ Awards" class="invert-logo">
+                        <span class="partner-name">IQ Awards</span>
+                    </a>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 10.png" alt="Ziad Bourji" class="invert-logo">
+                        <span class="partner-name">Ziad Bourji</span>
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 11.png" alt="General Entertainment Authority" class="invert-logo">
+                        <span class="partner-name">General Entertainment Authority</span>
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 12.png" alt="Enjoy Saudi" class="invert-logo">
+                        <span class="partner-name">Enjoy Saudi</span>
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 13.png" alt="Arab Reading Challenge" class="invert-logo">
+                        <span class="partner-name">Arab Reading Challenge</span>
+                    </div>
+                    <a class="partner-logo" href="https://www.youtube.com/@CedarsArtProduction" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 1.png" alt="Cedars Art Production" class="invert-logo">
+                        <span class="partner-name">Cedars Art Production</span>
+                    </a>
+                    <a class="partner-logo" href="https://www.youtube.com/watch?v=QqiqISFT15w" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 2.png" alt="Wael Kfoury" class="invert-logo">
+                        <span class="partner-name">Wael Kfoury</span>
+                    </a>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 3.png" alt="Arab Motion" class="invert-logo">
+                        <span class="partner-name">Arab Motion</span>
+                    </div>
+                    <a class="partner-logo" href="https://www.youtube.com/watch?v=cwYI_HqTA3o" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 4.png" alt="Georges Wassouf" class="invert-logo">
+                        <span class="partner-name">Georges Wassouf</span>
+                    </a>
+                    <a class="partner-logo" href="https://www.youtube.com/watch?v=NQU1cCWAbj8" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 5.png" alt="Marwan Khoury" class="invert-logo">
+                        <span class="partner-name">Marwan Khoury</span>
+                    </a>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 6.png" alt="Beirut Sports Club" class="invert-logo">
+                        <span class="partner-name">Beirut Sports Club</span>
+                    </div>
+                    <a class="partner-logo" href="https://www.youtube.com/@IraqAwards" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/img/partners/Success Partner 7.png" alt="IQ Awards" class="invert-logo">
+                        <span class="partner-name">IQ Awards</span>
+                    </a>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 10.png" alt="Ziad Bourji" class="invert-logo">
+                        <span class="partner-name">Ziad Bourji</span>
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 11.png" alt="General Entertainment Authority" class="invert-logo">
+                        <span class="partner-name">General Entertainment Authority</span>
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 12.png" alt="Enjoy Saudi" class="invert-logo">
+                        <span class="partner-name">Enjoy Saudi</span>
+                    </div>
+                    <div class="partner-logo">
+                        <img src="assets/img/partners/Success Partner 13.png" alt="Arab Reading Challenge" class="invert-logo">
+                        <span class="partner-name">Arab Reading Challenge</span>
+                    </div>
                 </div>
                 </div>
             </div>
