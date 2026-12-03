@@ -1537,3 +1537,151 @@ html[lang="ar"] .project-panel-close {
   right: auto;
   left: 16px;
 }
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1.1rem;
+  }
+
+  .logo img {
+    height: 40px;
+  }
+
+  .menu-toggle span {
+    display: none;
+  }
+
+  .lang-toggle {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.85rem;
+  }
+
+  .nav-overlay {
+    overflow-y: auto;
+    justify-content: flex-start;
+    padding: 88px 16px 40px;
+  }
+
+  .nav-links {
+    gap: 0.4rem;
+  }
+
+  .nav-links a,
+  .dropdown-toggle {
+    font-size: 1.45rem;
+    margin: 0.35rem 0;
+  }
+
+  .dropdown-menu a {
+    font-size: 0.95rem;
+  }
+
+  .hero {
+    height: 100svh;
+    min-height: 560px;
+  }
+
+  .hero-title {
+    font-size: clamp(2.1rem, 11vw, 3rem);
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .btn {
+    padding: 0.95rem 1.8rem;
+  }
+
+  .section-title {
+    font-size: 1.85rem;
+    letter-spacing: 0.02em;
+    margin-bottom: 1.5rem;
+  }
+
+  .showcase,
+  .services,
+  .horizons,
+  .stats,
+  .partners {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .showcase-item,
+  .showcase-item:nth-child(even) {
+    flex: 1 1 100%;
+    min-width: 0;
+    margin-top: 0;
+    margin-bottom: 2rem;
+  }
+
+  .horizons-text {
+    font-size: 1.15rem;
+    padding-right: 0;
+  }
+
+  .stat-number {
+    font-size: 3rem;
+  }
+
+  .stats-grid {
+    padding: 1.5rem 1rem;
+  }
+
+  .service-card {
+    height: 280px;
+  }
+
+  .partners-slider {
+    gap: 40px;
+  }
+
+  .project-item.wide,
+  .project-item.tall {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .stylish-sentence {
+    font-size: 1.8rem;
+    letter-spacing: 0;
+    margin: 32px 0;
+  }
+
+  .subpage-hero {
+    height: 48vh;
+    min-height: 240px;
+  }
+
+  .about-hero {
+    height: auto;
+    min-height: 0;
+    padding-top: 76px;
+  }
+
+  .contact-section {
+    padding: 110px 0 64px;
+  }
+
+  .contact-form-card,
+  .office-card {
+    padding: 22px;
+  }
+
+  .office-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-container {
+    height: 260px;
+  }
+
+  .project-panel {
+    padding: 16px;
+  }
+
+  .project-panel-card h3 {
+    font-size: 1.5rem;
+  }
+}
